@@ -1,0 +1,8 @@
+core/bin/
+*.swp
+*~
+.DS_Store
+core/bin/*
+core/internal/shellembed/dist/
+core/internal/qtruntimeembed/lib/
+!core/internal/shellembed/dist/.placeholder
